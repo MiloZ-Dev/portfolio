@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://miloz-dev.vercel.app',
+  site: 'https://milozdev.vercel.app',
   output: 'static',
   vite: {
     plugins: [tailwindcss()],
